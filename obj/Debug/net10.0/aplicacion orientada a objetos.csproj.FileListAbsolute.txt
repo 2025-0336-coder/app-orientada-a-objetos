@@ -1,0 +1,14 @@
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\bin\Debug\net10.0\aplicacion orientada a objetos.exe
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\bin\Debug\net10.0\aplicacion orientada a objetos.deps.json
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\bin\Debug\net10.0\aplicacion orientada a objetos.runtimeconfig.json
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\bin\Debug\net10.0\aplicacion orientada a objetos.dll
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\bin\Debug\net10.0\aplicacion orientada a objetos.pdb
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.AssemblyInfo.cs
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.dll
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\refint\aplicacion orientada a objetos.dll
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.pdb
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\aplicacion orientada a objetos.genruntimeconfig.cache
+C:\Users\DELL\source\repos\aplicacion orientada a objetos\obj\Debug\net10.0\ref\aplicacion orientada a objetos.dll
